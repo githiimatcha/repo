@@ -1,0 +1,24 @@
+.DS_Store
+**/.DS_Store
+
+# temp dumps / galleries
+assets/temp_gallery/
+**/temp_gallery/
+
+assets/**/*.png
+assets/**/*.jpg
+assets/**/*.jpeg
+assets/**/*.webp
+assets/**/*.gif
+assets/**/temp_*/
+
+# backups & drafts
+*_backup.*
+backup/
+drafts/
+
+# notes
+*.rtf
+
+# exports
+*.pdf
